@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — Dual VPN Manager</title>
+<style>
+  :root {
+    --bg: #0D1117;
+    --bg-raised: #161B27;
+    --ink: #E6EDF6;
+    --ink-dim: #9AA7BA;
+    --accent: #4ADE80;
+    --hairline: #242C3D;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 16px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 96px; }
+  header { border-bottom: 1px solid var(--hairline); padding-bottom: 32px; margin-bottom: 40px; }
+  .eyebrow {
+    color: var(--accent); text-transform: uppercase; letter-spacing: 0.14em;
+    font-size: 12px; font-weight: 700; margin-bottom: 12px;
+  }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.15; font-weight: 800; letter-spacing: -0.02em; }
+  .meta { color: var(--ink-dim); font-size: 14px; margin-top: 14px; }
+  h2 {
+    font-size: 19px; font-weight: 700; margin: 40px 0 12px;
+    padding-top: 24px; border-top: 1px solid var(--hairline);
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p { margin-bottom: 14px; color: var(--ink); }
+  p.dim, li.dim { color: var(--ink-dim); }
+  ul { margin: 0 0 14px 22px; }
+  li { margin-bottom: 8px; }
+  strong { color: var(--ink); }
+  .card {
+    background: var(--bg-raised); border: 1px solid var(--hairline);
+    border-radius: 12px; padding: 20px 22px; margin: 20px 0;
+  }
+  .card p:last-child { margin-bottom: 0; }
+  .placeholder {
+    background: rgba(74, 222, 128, 0.1); color: var(--accent);
+    border: 1px dashed rgba(74, 222, 128, 0.45); border-radius: 6px;
+    padding: 1px 8px; font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 14px;
+    white-space: nowrap;
+  }
+  .note {
+    border-left: 3px solid var(--accent); padding: 10px 16px;
+    background: rgba(74, 222, 128, 0.05); border-radius: 0 8px 8px 0; margin: 16px 0;
+  }
+  footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--hairline); color: var(--ink-dim); font-size: 13px; }
+  a { color: var(--accent); }
+  @media print {
+    body { background: #fff; color: #111; }
+    .wrap { max-width: none; }
+    h2 { border-color: #ddd; }
+    .card { background: #f7f7f7; border-color: #ddd; }
+    .eyebrow, .placeholder, a { color: #0a7a35; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="eyebrow">Privacy Policy</div>
+  <h1>Dual VPN Manager</h1>
+  <p class="meta">Effective date: <span class="placeholder">December 9, 2026</span> · Operator: <span class="placeholder">Billy Mask</span></p>
+</header>
+
+<div class="note">
+  <p><strong>The short version:</strong> Dual VPN Manager routes your internet traffic through VPN servers <strong>you configure yourself</strong>. We never see your traffic. Data stored on your device stays on your device unless a feature explicitly says otherwise below.</p>
+</div>
+
+<h2>1. What this app does</h2>
+<p>Dual VPN Manager lets you connect to virtual private networks using WireGuard configurations that you provide. The app manages connections, schedules, split tunneling, and DNS tools. It is a client for servers you control or subscribe to directly — it is not a VPN provider, and we do not operate any VPN servers.</p>
+
+<h2>2. VPN traffic</h2>
+<p>All network traffic tunneled through the app is encrypted and sent to the VPN server endpoints defined in <strong>your</strong> configuration files. Because we do not operate those servers:</p>
+<ul>
+  <li>We never receive, log, inspect, or store your browsing activity, traffic content, or destination addresses.</li>
+  <li>Your traffic is governed by the policies of the VPN server operator you configured — typically a server you or your provider run.</li>
+</ul>
+
+<h2>3. Data stored on your device only</h2>
+<p>The following data is stored locally in the app's private storage and is <strong>never uploaded</strong> to us or anyone else:</p>
+<ul>
+  <li>Your VPN profiles and WireGuard configuration details (server addresses, keys, credentials).</li>
+  <li>App settings, theme preference, and schedules.</li>
+  <li>The list of apps installed on your device, used to power Split Tunneling and the App Network Scheduler.</li>
+  <li>Connection history, speed-test results, and app logs.</li>
+</ul>
+<p class="dim">You can erase all of it by uninstalling the app or clearing its data in Android settings.</p>
+
+<h2>4. Local network scanning</h2>
+<p>The Network tab can list devices on your Wi-Fi network (for example, to identify your router). This scan happens <strong>on your device, against your local network only</strong>, and results stay on your device.</p>
+
+<h2>5. Data that leaves your device</h2>
+<div class="card">
+  <p><strong>Scheduled jobs and DNS intelligence.</strong> To provide scheduled connection tasks and DNS-analysis features, the app syncs a minimal job record with our backend (hosted on Google Cloud/Firebase) using <strong>anonymous authentication</strong> — a random identifier with no name, email, or phone number attached. Job records contain the task parameters (for example, connection schedule times) and a status. They do not contain your browsing activity or traffic content.</p>
+</div>
+<ul>
+  <li><strong>DNS queries:</strong> when you use the built-in DNS tools, queries are resolved by the DNS servers configured in your VPN profile or the encrypted-DNS provider you select in the app. We do not proxy or log those queries.</li>
+  <li><strong>Crash and error information:</strong> the app shows errors directly on screen; we do not operate third-party crash-reporting or analytics SDKs.</li>
+</ul>
+
+<h2>6. Permissions we request and why</h2>
+<ul>
+  <li><strong>VPN Service:</strong> to establish the encrypted tunnel (Android shows its own consent dialog).</li>
+  <li><strong>Notifications:</strong> to show the connection status while a tunnel is active.</li>
+  <li><strong>Network / Wi-Fi state:</strong> to show connection quality, the current network, and devices on your LAN.</li>
+  <li><strong>Foreground service:</strong> to keep the tunnel alive while you use other apps.</li>
+</ul>
+
+<h2>7. What we do not do</h2>
+<ul>
+  <li>We do not sell, rent, or share personal data. We have no personal data to sell.</li>
+  <li>We do not show advertising or embed ad/tracking SDKs.</li>
+  <li>We do not require an account, email, or phone number.</li>
+  <li>We do not knowingly collect data from children under 13. The app is not directed at children.</li>
+</ul>
+
+<h2>8. Data retention and security</h2>
+<p>Anonymous job records on our backend are retained only as long as needed to run the scheduled-task feature and are periodically purged. Data on your device is protected by Android's app sandbox. VPN keys are never transmitted to our backend.</p>
+
+<h2>9. Your choices</h2>
+<ul>
+  <li>Delete local data: uninstall the app or clear its data.</li>
+  <li>Stop backend sync: disable scheduled tasks; previously synced anonymous job records are purged on the backend's normal schedule.</li>
+  <li>Opt out of notifications: deny the notification permission or toggle it off in Android settings.</li>
+</ul>
+
+<h2>10. Changes to this policy</h2>
+<p>If we change this policy materially, we will update the effective date above and, where practical, show a notice inside the app.</p>
+
+<h2>11. Contact</h2>
+<p>Questions or requests about privacy: <span class="placeholder"><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="d380a3bcbdb4aa93bea4b2bbe0e0e0fdb0bcbe">[email&#160;protected]</a></span></p>
+
+<footer>
+  Dual VPN Manager · <span class="placeholder">Billy Mask</span> · This policy describes the app as configured at the effective date. Google Play's Data Safety section should be filled out consistently with this document.
+</footer>
+
+</div>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+</html>
